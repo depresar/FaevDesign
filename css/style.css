@@ -701,10 +701,7 @@ html.is-preloading {
     right: 40px;
     bottom: 40px;
     z-index: 3;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    padding-top: 34px;
+    padding-top: 1px; /* линия сверху, под ней — бегущая строка */
 }
 
 .hero__line {
@@ -817,6 +814,44 @@ html.is-preloading {
     height: 26% !important;
     inset: 37% !important;
     fill: var(--accent);
+}
+
+/* Тонкая бегущая строка внизу главного экрана */
+.hero__ticker {
+    margin-top: 18px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    opacity: 0;
+    transition: opacity 1s 0.6s;
+}
+
+.is-loaded .hero__ticker {
+    opacity: 1;
+}
+
+.hero__ticker-track {
+    display: flex;
+    width: max-content;
+    white-space: nowrap;
+    font-size: 0.85rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.75);
+    animation: heroTicker 28s linear infinite;
+}
+
+.hero__ticker-track > * {
+    padding: 0 18px;
+}
+
+.hero__ticker-track i {
+    font-style: normal;
+    color: var(--accent);
+}
+
+@keyframes heroTicker {
+    to { transform: translateX(-50%); }
 }
 
 /* Маска для появления текста снизу */
@@ -1446,11 +1481,11 @@ html.is-preloading {
    ========================================================= */
 
 .marquee {
-    padding: clamp(40px, 6vw, 90px) 0;
+    padding: clamp(32px, 4vw, 60px) 0;
     overflow: hidden;
     font-family: var(--font-display);
     font-weight: 500;
-    font-size: clamp(3rem, 8vw, 9rem);
+    font-size: clamp(2.2rem, 4.6vw, 5.2rem);
     line-height: 1;
     letter-spacing: -0.05em;
     border-top: 1px solid var(--line);
@@ -2243,8 +2278,17 @@ html.is-preloading {
     }
 
     .hero__title {
-        padding-top: 96px;
+        padding-top: 128px;
         font-size: 10vw;
+    }
+
+    .hero__ticker {
+        margin-top: 14px;
+    }
+
+    .hero__ticker-track {
+        font-size: 0.72rem;
+        animation-duration: 20s;
     }
 
     .hero__person {

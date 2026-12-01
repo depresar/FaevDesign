@@ -114,6 +114,9 @@ const EN = {
 
     // Бегущая строка и теги
     'Веб-дизайн': 'Web design',
+    'UX/UI дизайн': 'UX/UI design',
+    'AI-автоматизация': 'AI automation',
+    'UX/UI дизайн, AI-автоматизация, Веб-дизайн, Tilda Zero Block, Figma': 'UX/UI design, AI automation, Web design, Tilda Zero Block, Figma',
     'Анимации': 'Animation',
     'Лендинги': 'Landing pages',
     'Корпоративные сайты': 'Corporate websites',
@@ -124,7 +127,7 @@ const EN = {
     '(Обо мне)': '(About)',
     'Привет, я Иван Фаев': 'Hi, I’m Ivan Faev',
     'Я веб-дизайнер: делаю дизайн и вёрстку интернет-магазинов, лендингов и корпоративных сайтов.': 'I’m a web designer: I design and build online stores, landing pages and corporate websites.',
-    'Собираю нестандартные проекты на Tilda, включая сложные анимации в Zero Block, CSS и JS, и разрабатываю сайты с помощью кода. Работаю и в Figma: если проекту нужен отдельный макет, отрисую его по запросу.': 'I build non-standard projects on Tilda, including complex animations in Zero Block, CSS and JS, and develop websites in code. I also work in Figma: if a project needs a separate mockup, I’ll design it on request.',
+    'Делаю сайты на Tilda, включая сложные анимации в Zero Block, и на чистом коде — с размещением на своём хостинге, без привязки к конструктору. Работаю и в Figma: если проекту нужен отдельный макет, отрисую его по запросу.': 'I build websites on Tilda, including complex animations in Zero Block, and in pure code — hosted on my own hosting, with no website builder lock-in. I also work in Figma: if a project needs a separate mockup, I’ll design it on request.',
     'Основной инструмент — Claude Code, AI-ассистент для программирования. Собираю дизайн сразу в коде: ставлю задачу, а опыт и насмотренность помогают быстро прийти к нужному результату. Сайт с анимациями и интеграциями готов быстрее, а правки видны сразу на живой странице.': 'My main tool is Claude Code, an AI coding assistant. I build the design straight in code: I set the task, and experience and a trained eye help me get to the right result fast. A site with animations and integrations is ready sooner, and changes show up right on the live page.',
     'Работаю удалённо, на связи в Telegram и WhatsApp.': 'I work remotely and I’m available on Telegram and WhatsApp.',
 
@@ -149,18 +152,23 @@ const EN = {
     'от $200': 'from $200',
     'от $350': 'from $350',
     'от $550': 'from $550',
+    'Интернет-магазин под ключ': 'Turnkey online store',
+    'Каталог и карточки товаров': 'Catalogue and product pages',
+    'Корзина и оформление заказа': 'Cart and checkout',
+    'Подключение оплаты и доставки': 'Payment and delivery setup',
+    'Tilda или код на своём хостинге': 'Tilda or code on my own hosting',
+    'от $650': 'from $650',
 
     // Вопросы
     '(Вопросы)': '(FAQ)',
     'Частые вопросы': 'Frequently asked questions',
     'Как происходит оплата?': 'How does payment work?',
-    'Работа делится на этапы. Обычно это предоплата 50% перед началом работы и оставшиеся 50% после согласования дизайна или при сдаче готового проекта.': 'The work is split into stages. Usually it’s a 50% prepayment before the work starts and the remaining 50% once the design is approved or when the finished project is delivered.',
+    'Работа делится на этапы. Обычно это предоплата 50% перед началом работы и оставшиеся 50% после согласования дизайна или при сдаче готового проекта. Оплатить можно в долларах или в рублях.': 'The work is split into stages. Usually it’s a 50% prepayment before the work starts and the remaining 50% once the design is approved or when the finished project is delivered. You can pay in US dollars or in roubles.',
     'Будет ли макет в Figma?': 'Will there be a Figma mockup?',
     'По запросу — да. Обычно я делаю дизайн сразу в коде: вы смотрите живой сайт в браузере и на телефоне и даёте правки. Если нужно сначала утвердить картинку или передать макет другой команде, отрисую дизайн в Figma.':
         'Yes, on request. Usually I design straight in code: you look at the live site in a browser and on your phone and give feedback. If you need to approve a picture first or hand a mockup to another team, I’ll design it in Figma.',
     'Сколько времени занимает разработка?': 'How long does development take?',
-    'Всё зависит от сложности задачи. Лендинг в среднем занимает от 7 до 14 дней. Многостраничный корпоративный сайт — от 3 до 5 недель с учётом всех согласований.':
-        'It depends on the complexity. A landing page usually takes 7 to 14 days. A multi-page corporate website takes 3 to 5 weeks, including all approvals.',
+    'Всё зависит от объёма задачи. Простой лендинг — от 5 до 7 дней, многостраничный сайт — от 7 до 20 дней, интернет-магазин — от 10 до 30 дней с учётом согласований.': 'It depends on the scope. A simple landing page takes 5 to 7 days, a multi-page website 7 to 20 days, an online store 10 to 30 days, including approvals.',
     'Смогу ли я сам редактировать сайт?': 'Will I be able to edit the site myself?',
     'Да. Если сайт собирается на Tilda, я записываю подробную видеоинструкцию о том, как менять тексты, картинки и добавлять новые блоки самостоятельно, без знания кода.':
         'Yes. If the site is built on Tilda, I record a detailed video guide on how to change texts and images and add new blocks yourself — no coding required.',
