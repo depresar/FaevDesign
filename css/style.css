@@ -816,6 +816,11 @@ html.is-preloading {
     fill: var(--accent);
 }
 
+/* Быстрые переходы под шапкой — видны только на телефоне */
+.hero__quick {
+    display: none;
+}
+
 /* Тонкая бегущая строка внизу главного экрана */
 .hero__ticker {
     margin-top: 18px;
@@ -2400,8 +2405,60 @@ html.is-preloading {
         border-radius: 22px;
     }
 
+    .hero__quick {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 72px;
+        z-index: 4;
+        display: flex;
+        gap: 8px;
+        padding: 0 10px;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: opacity 0.8s 0.4s, transform 0.8s 0.4s var(--ease);
+    }
+
+    .is-loaded .hero__quick {
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero__quick a {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        height: 44px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        font-size: 0.85rem;
+        white-space: nowrap;
+        transition: background 0.3s, border-color 0.3s;
+    }
+
+    .hero__quick a:active {
+        background: var(--accent);
+        border-color: var(--accent);
+    }
+
+    .hero__quick sup {
+        font-size: 0.65rem;
+        color: rgba(255, 255, 255, 0.55);
+        vertical-align: 0.5em;
+    }
+
+    /* Заголовок привязан к верху фото: макушка чуть заходит на синюю строку */
     .hero__title {
-        padding-top: 128px;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 57%;
+        padding: 0 8px;
         font-size: 10vw;
     }
 
@@ -2719,6 +2776,14 @@ html.is-preloading {
 
     .modal__box {
         padding: 40px 22px 24px;
+    }
+}
+
+/* Невысокие телефоны (iPhone SE и т.п.): заголовок мельче, чтобы не упирался в кнопки */
+@media (max-width: 768px) and (max-height: 720px) {
+    .hero__title {
+        bottom: 55%;
+        font-size: 8.6vw;
     }
 }
 
