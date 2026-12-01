@@ -125,6 +125,15 @@ const EN = {
 
     // Обо мне
     '(Обо мне)': '(About)',
+    'Веб-дизайнер': 'Web designer',
+    'Статус': 'Status',
+    'Открыт для проектов': 'Open for projects',
+    'Опыт': 'Experience',
+    '5+ лет': '5+ years',
+    'Формат': 'Format',
+    'Удалённо': 'Remote',
+    'Стек': 'Stack',
+    'Написать в Telegram': 'Message on Telegram',
     'Привет, я Иван Фаев': 'Hi, I’m Ivan Faev',
     'Я веб-дизайнер: делаю дизайн и вёрстку интернет-магазинов, лендингов и корпоративных сайтов.': 'I’m a web designer: I design and build online stores, landing pages and corporate websites.',
     'Делаю сайты на Tilda, включая сложные анимации в Zero Block, и на чистом коде — с размещением на своём хостинге, без привязки к конструктору. Работаю и в Figma: если проекту нужен отдельный макет, отрисую его по запросу.': 'I build websites on Tilda, including complex animations in Zero Block, and in pure code — hosted on my own hosting, with no website builder lock-in. I also work in Figma: if a project needs a separate mockup, I’ll design it on request.',
