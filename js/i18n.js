@@ -88,6 +88,8 @@ const EN = {
     'ПРО.Дизайн Бюро': 'PRO.Design Bureau',
     '(студия дизайна интерьера)': '(interior design studio)',
     '(магазин морепродуктов)': '(seafood store)',
+    '(фарфоровая посуда с росписью)': '(hand-painted porcelain tableware)',
+    '(магазин керамики ручной работы)': '(handmade ceramics store)',
     'ВДох': 'VDOH',
     '(керамика ручной работы)': '(handmade ceramics)',
     '(фарфоровая посуда)': '(porcelain tableware)',
