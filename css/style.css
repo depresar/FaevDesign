@@ -701,38 +701,10 @@ html.is-preloading {
     right: 40px;
     bottom: 40px;
     z-index: 3;
-    padding-top: 1px; /* линия сверху, под ней — бегущая строка */
 }
 
-.hero__line {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0;
-    height: 1px;
-    background: rgba(255, 255, 255, 0.18);
-    transform: scaleX(0);
-    transition: transform 1.6s 0.4s var(--ease);
-}
 
-.hero__line::before,
-.hero__line::after {
-    content: "";
-    position: absolute;
-    top: -1px;
-    width: 80px;
-    height: 3px;
-    background: var(--accent);
-}
-
-.hero__line::before { left: 0; }
-.hero__line::after  { right: 0; }
-
-.is-loaded .hero__line {
-    transform: none;
-}
-
-.hero__info {
+.is-loaded .hero__info {
     display: flex;
     flex-direction: column;
     gap: 4px;
@@ -821,7 +793,7 @@ html.is-preloading {
     position: absolute;
     left: 40px;
     right: 40px;
-    bottom: 104px;
+    bottom: 84px;
     z-index: 4;
     display: flex;
     justify-content: space-between;
@@ -870,7 +842,7 @@ html.is-preloading {
 
 /* Тонкая бегущая строка внизу главного экрана */
 .hero__ticker {
-    margin-top: 18px;
+    margin-top: 0;
     overflow: hidden;
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
     mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
@@ -2487,10 +2459,6 @@ html.is-preloading {
         font-size: 8.8vw;
     }
 
-    .hero__ticker {
-        margin-top: 14px;
-    }
-
     .hero__ticker-track {
         font-size: 0.63rem;
         animation-duration: 20s;
@@ -2525,7 +2493,6 @@ html.is-preloading {
         left: 20px;
         right: 20px;
         bottom: 22px;
-        padding-top: 20px;
     }
 
     .hero__info {
@@ -2842,13 +2809,7 @@ html.is-preloading {
     .case[data-reveal] .case__info,
     .hero__person img,
     .hero__info,
-    .hero__line {
-        opacity: 1;
-        transform: none;
-        filter: none;
-    }
-
-    .case__media {
+        .case__media {
         clip-path: none;
     }
 
