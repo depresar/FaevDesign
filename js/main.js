@@ -287,6 +287,7 @@ const leadForm = document.getElementById('leadForm');
 const submitBtn = document.getElementById('submitBtn');
 
 function openForm() {
+    formOpenedAt = Date.now();
     toggleMenu(false);
     formView.hidden = false;
     successView.hidden = true;
@@ -313,6 +314,28 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeForm(
 // Сюда вписывается адрес воркера вида https://faev-leads.ИМЯ.workers.dev
 const LEAD_ENDPOINT = 'https://faev-leads.faev98.workers.dev';
 
+// Капча Cloudflare Turnstile: сюда вписывается публичный Site Key из Cloudflare
+// (Turnstile → ваш сайт). Пока ключа нет, капча на форме не показывается.
+const TURNSTILE_SITEKEY = '';
+let formOpenedAt = Date.now();
+
+function setupCaptcha() {
+    if (!TURNSTILE_SITEKEY) return;
+    const box = document.createElement('div');
+    box.className = 'form__captcha cf-turnstile';
+    box.dataset.sitekey = TURNSTILE_SITEKEY;
+    box.dataset.size = 'flexible';
+    box.dataset.theme = 'light';
+    box.dataset.language = document.documentElement.lang === 'en' ? 'en' : 'ru';
+    leadForm.insertBefore(box, leadForm.querySelector('.consent'));
+    const script = document.createElement('script');
+    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+    script.async = true;
+    script.defer = true;
+    document.head.appendChild(script);
+}
+setupCaptcha();
+
 async function sendLead(data) {
     if (!LEAD_ENDPOINT) throw new Error('Адрес приёма заявок не указан');
     const response = await fetch(LEAD_ENDPOINT, {
@@ -330,12 +353,16 @@ leadForm.addEventListener('submit', async (e) => {
     submitBtn.disabled = true;
 
     try {
-        await sendLead(Object.fromEntries(new FormData(leadForm)));
+        const data = Object.fromEntries(new FormData(leadForm));
+        data.elapsed = Date.now() - formOpenedAt;
+        await sendLead(data);
         formView.hidden = true;
         successView.hidden = false;
         leadForm.reset();
+        if (window.turnstile) window.turnstile.reset();
         setTimeout(closeForm, 4000);
     } catch (error) {
+        if (window.turnstile) window.turnstile.reset();
         alert(tr('Не удалось отправить заявку. Пожалуйста, напишите мне напрямую в Telegram: @iwebdsgn'));
         console.error(error);
     } finally {

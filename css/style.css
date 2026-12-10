@@ -2165,6 +2165,11 @@ html.is-preloading {
     border-color: var(--ink);
 }
 
+/* Капча Cloudflare Turnstile */
+.form__captcha {
+    min-height: 65px;
+}
+
 /* Галочка согласия на обработку данных */
 .consent {
     position: relative;

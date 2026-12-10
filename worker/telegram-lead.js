@@ -5,6 +5,8 @@
    воркера на Cloudflare (Settings → Variables and Secrets):
      BOT_TOKEN — токен бота от @BotFather (тип Secret)
      CHAT_ID   — ваш Telegram ID (тип Text или Secret)
+     TURNSTILE_SECRET — секретный ключ капчи Cloudflare Turnstile (тип Secret).
+                        Пока он не задан, капча не проверяется.
    ========================================================= */
 
 // С каких сайтов разрешено отправлять заявки
@@ -49,8 +51,25 @@ export default {
             return reply(400, { ok: false }, origin);
         }
 
-        // Скрытое поле-ловушка: люди его не видят, а спам-боты заполняют
-        if (data.website) return reply(200, { ok: true }, origin);
+        // Скрытое поле-ловушка: люди его не видят, а спам-боты заполняют.
+        // Слишком быстрая отправка (меньше 3 секунд с открытия формы) — тоже бот.
+        // Боту отвечаем «успешно», чтобы он не пробовал снова, но в Telegram ничего не шлём.
+        if (data.website || Number(data.elapsed) < 3000) return reply(200, { ok: true }, origin);
+
+        // Капча Cloudflare Turnstile
+        if (env.TURNSTILE_SECRET) {
+            const check = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    secret: env.TURNSTILE_SECRET,
+                    response: String(data['cf-turnstile-response'] || ''),
+                    remoteip: request.headers.get('CF-Connecting-IP') || undefined,
+                }),
+            });
+            const result = await check.json().catch(() => ({ success: false }));
+            if (!result.success) return reply(403, { ok: false, error: 'captcha' }, origin);
+        }
 
         const name = clean(data.name);
         const contact = clean(data.contact);
