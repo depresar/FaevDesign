@@ -316,7 +316,7 @@ const LEAD_ENDPOINT = 'https://faev-leads.faev98.workers.dev';
 
 // Капча Cloudflare Turnstile: сюда вписывается публичный Site Key из Cloudflare
 // (Turnstile → ваш сайт). Пока ключа нет, капча на форме не показывается.
-const TURNSTILE_SITEKEY = '0x4AAAAAAGp_qVBerlag7Iqq';
+const TURNSTILE_SITEKEY = '0x4AAAAAAGqAFrN7mSKaW-T3';
 let formOpenedAt = Date.now();
 
 function setupCaptcha() {
