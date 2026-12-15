@@ -623,6 +623,11 @@ html.is-preloading {
     will-change: transform;
 }
 
+/* Копия слова нужна только для бегущей строки на телефоне */
+.hero__bgword-dup {
+    display: none;
+}
+
 /* Тёплый свет за фигурой */
 .hero__glow {
     position: absolute;
@@ -2474,9 +2479,32 @@ html.is-preloading {
         bottom: 0;
     }
 
+    /* На телефоне слово «faevdesign» медленно плывёт справа налево, чтобы его можно было прочитать */
     .hero__bgword {
-        font-size: 26.4vw;
-        bottom: 18%;
+        left: 0;
+        translate: none;
+        top: 128px;
+        bottom: auto;
+        font-size: 21vw;
+        color: #1b1b21;
+    }
+
+    .hero__bgword-track {
+        display: flex;
+        width: max-content;
+        animation: bgwordRun 22s linear infinite;
+    }
+
+    .hero__bgword-track span {
+        padding-right: 0.35em;
+    }
+
+    .hero__bgword-dup {
+        display: inline;
+    }
+
+    @keyframes bgwordRun {
+        to { transform: translateX(-50%); }
     }
 
     /* На телефоне бейдж стоит в потоке сразу под заголовком — не наезжает на текст при любой высоте экрана */
