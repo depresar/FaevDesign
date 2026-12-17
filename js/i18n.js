@@ -11,7 +11,8 @@
 const EN = {
     // Заголовок вкладки и описание для поисковиков
     'Faev Design — интернет-магазины и лендинги под ключ | Иван Фаев': 'Faev Design — online stores and landing pages, turnkey | Ivan Faev',
-    'Иван Фаев — веб-дизайнер. Делаю интернет-магазины и лендинги под ключ: дизайн и разработка сразу в коде с Claude Code, сайты на Tilda (Zero Block) и других платформах, макеты в Figma — по запросу.': 'Ivan Faev — web designer. I build online stores and landing pages, turnkey: design and development straight in code with Claude Code, websites on Tilda (Zero Block) and other platforms, Figma mockups on request.',
+    'Иван Фаев — веб-дизайнер. Делаю интернет-магазины и лендинги под ключ: уникальный дизайн без шаблонов, сразу в коде с Claude Code. По желанию работаю в Figma — с вашими макетами или создаём новые.':
+        'Ivan Faev — web designer. I build online stores and landing pages, turnkey: unique, non-template design made straight in code with Claude Code. Figma on request — with your mockups or new ones.',
 
     // Прелоадер и шапка
     'Веб-дизайн и разработка сайтов': 'Web design & development',
