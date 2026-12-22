@@ -89,6 +89,7 @@ const EN = {
     'ПРО.Дизайн Бюро': 'PRO.Design Bureau',
     '(студия дизайна интерьера)': '(interior design studio)',
     '(магазин морепродуктов)': '(seafood store)',
+    '(бренд фарфоровых украшений)': '(porcelain jewellery brand)',
     '(креативное ателье из Дубая)': '(creative atelier from Dubai)',
     '(магазин шёлковых платков)': '(silk scarves store)',
     'CASAVISION — креативное ателье из Дубая': 'CASAVISION — creative atelier from Dubai',
