@@ -83,7 +83,7 @@ const EN = {
 
     // Кейсы
     'Последние проекты': 'Recent projects',
-    'Интернет-магазины, лендинги и корпоративные сайты. Наведите на проект, чтобы пролистать его первые экраны, и нажмите, чтобы открыть сайт.': 'Online stores, landing pages and corporate websites. Hover over a project to scroll through its first screens, and click to open the site.',
+    'Интернет-магазины, лендинги и корпоративные сайты. Превью сами листают сайт — нажмите на проект, чтобы открыть его.': 'Online stores, landing pages and corporate websites. The previews scroll through each site — click a project to open it.',
     'Каждый сайт делаю под задачу бизнеса: чтобы клиенту было удобно найти товар, понять предложение и оставить заявку.': 'Every site is built around the business goal: so that customers can easily find a product, understand the offer and get in touch.',
     'Год': 'Year',
     'ПРО.Дизайн Бюро': 'PRO.Design Bureau',

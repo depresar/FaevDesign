@@ -1357,9 +1357,19 @@ html.is-preloading {
     transform: scale(1);
 }
 
-/* Наведение: скриншот плавно пролистывается до второго экрана */
+/* Превью сами медленно «листают» сайт вниз и обратно, когда карточка на экране.
+   Скриншоты длинные (до 3 экранов); при наведении прокрутка встаёт на паузу */
+.case.is-in .case__media img {
+    animation: caseScroll 16s ease-in-out 1.6s infinite alternate;
+}
+
 .case:hover .case__media img {
-    object-position: bottom center;
+    animation-play-state: paused;
+}
+
+@keyframes caseScroll {
+    0%, 8%    { object-position: 50% 0%; }
+    92%, 100% { object-position: 50% 100%; }
 }
 
 /* Тонкая рамка-«экран» поверх скриншота */
