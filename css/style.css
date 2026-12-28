@@ -623,24 +623,6 @@ html.is-preloading {
     will-change: transform;
 }
 
-/* Новогодняя «снежная шапка» на логотипе: неровный сугроб поверх букв */
-.snowcap {
-    position: relative;
-    display: inline-block;
-}
-
-.snowcap::before {
-    content: "";
-    position: absolute;
-    left: -0.04em;
-    right: 0.2em;
-    top: -0.13em;
-    height: 0.26em;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M0 30 C 10 14 24 10 38 16 C 50 6 68 4 82 14 C 96 8 110 10 120 18 C 134 6 156 4 170 14 C 184 10 196 12 206 20 C 220 8 240 6 256 16 C 268 10 282 10 292 18 C 306 8 326 6 340 16 C 352 12 366 12 376 20 C 386 14 396 16 400 24 L 400 30 C 386 34 372 28 360 32 C 344 26 330 34 314 30 C 298 26 284 34 268 30 C 252 26 238 34 222 30 C 206 26 190 34 174 30 C 158 26 142 34 126 30 C 110 26 96 34 80 30 C 64 26 50 34 34 30 C 20 26 10 34 0 30 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-    filter: drop-shadow(0 0.03em 0.03em rgba(0, 0, 0, 0.25));
-    pointer-events: none;
-}
-
 /* Тёплый свет за фигурой */
 .hero__glow {
     position: absolute;
