@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20261222">
+    <link rel="stylesheet" href="css/style.css?v=20261228">
 </head>
 <body>
 
@@ -32,7 +32,7 @@
             <svg class="preloader__mark" viewBox="0 0 64 64" width="64" height="64">
                 <path d="M22 8h40l-5 12H34l-3 8h20l-5 12H26l-7 18H2z"/>
             </svg>
-            <span class="preloader__word"><span>Faev Design<sup>®</sup></span></span>
+            <span class="preloader__word"><span class="snowcap">Faev Design<sup>®</sup></span></span>
         </div>
         <div class="preloader__bottom">
             <span class="preloader__caption">Веб-дизайн и разработка сайтов</span>
@@ -57,7 +57,7 @@
                     </nav>
                 </div>
 
-                <a href="#top" class="header__logo">Faev Design<sup>®</sup></a>
+                <a href="#top" class="header__logo snowcap">Faev Design<sup>®</sup></a>
 
                 <div class="header__actions">
                     <div class="lang" role="group" aria-label="Language">
@@ -110,7 +110,7 @@
                 </h1>
 
                 <div class="hero__person" data-speed="0.12">
-                    <img src="img/ivan-hero.webp?v=2" alt="Иван Фаев" fetchpriority="high">
+                    <img src="img/ivan-hero-ny.webp" alt="Иван Фаев" fetchpriority="high">
                 </div>
 
                 <div class="hero__bottom">
@@ -400,7 +400,7 @@
                     <div class="profile__bar"><i></i><i></i><i></i><span>faevdsgn.space/profile</span></div>
                     <div class="profile__head">
                         <div class="profile__avatar">
-                            <img src="img/ivan.webp" alt="Иван Фаев" loading="lazy">
+                            <img src="img/ivan-avatar-ny.webp" alt="Иван Фаев" loading="lazy">
                             <i class="profile__online"></i>
                         </div>
                         <div class="profile__name">
@@ -534,7 +534,7 @@
             </div>
 
             <footer class="footer container">
-                <div class="footer__big">Faev Design<sup>®</sup></div>
+                <div class="footer__big snowcap">Faev Design<sup>®</sup></div>
                 <div class="footer__bottom">
                     <span>© 2026 Иван Фаев</span>
                     <nav class="footer__legal">
@@ -591,8 +591,10 @@
         </div>
     </div>
 
-    <script src="js/i18n.js?v=20261222"></script>
-    <script src="js/vendor/lenis.min.js?v=20261222"></script>
-    <script src="js/main.js?v=20261222"></script>
+    <script src="js/i18n.js?v=20261228"></script>
+    <script src="js/vendor/lenis.min.js?v=20261228"></script>
+    <!-- Новогодний снег: чтобы убрать, удалите эту строку -->
+    <script src="js/snow.js?v=1" defer></script>
+    <script src="js/main.js?v=20261228"></script>
 </body>
 </html>
